@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ziroom smart home",
+        "description": "Sign in with the chosen identity. The default 智爱家 App identity does not log out the 自如 app on your phone; the 自如 App identity does. Note: the 智爱家 identity logs out a 智爱家 app that is signed in on your phone.",
+        "data": {
+          "phone": "Phone number",
+          "password": "Password",
+          "identity": "Sign-in identity"
+        }
+      },
+      "select_home": {
+        "title": "Select a home",
+        "description": "You can switch homes later in the integration options.",
+        "data": {
+          "hid": "Home"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to Ziroom again",
+        "description": "The sign-in is no longer valid. Enter the password again.",
+        "data": {
+          "phone": "Phone number",
+          "password": "Password",
+          "identity": "Sign-in identity"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid phone number or password",
+      "cannot_connect": "Failed to connect to the Ziroom cloud",
+      "no_home": "No home found under this account"
+    },
+    "abort": {
+      "already_configured": "This account is already configured",
+      "reauth_successful": "Signed in again"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ziroom smart home options",
+        "description": "The integration is reloaded after saving.",
+        "data": {
+          "hid": "Home",
+          "scan_interval": "Polling interval (seconds)",
+          "allow_control": "Allow controlling devices",
+          "mqtt_enabled": "Enable real-time state updates"
+        }
+      }
+    }
+  }
+}

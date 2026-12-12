@@ -1,0 +1,15 @@
+{
+  "domain": "ziroom",
+  "name": "自如智家 Ziroom",
+  "codeowners": [
+    "@stevenjoezhang"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/stevenjoezhang/hass-ziroom",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/stevenjoezhang/hass-ziroom/issues",
+  "requirements": [
+    "paho-mqtt>=1.6.1"
+  ],
+  "version": "0.3.0"
+}
