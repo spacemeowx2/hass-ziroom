@@ -2,9 +2,9 @@
 
 [![通过HACS添加集成](https://my.home-assistant.io/badges/hacs_repository.svg)][hacs]
 
-![](https://forthebadge.com/images/badges/made-with-python.svg)
-![](https://forthebadge.com/images/badges/powered-by-electricity.svg)
-![](https://forthebadge.com/images/badges/makes-people-smile.svg)
+![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/made-with-python.svg)
+![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/powered-by-electricity.svg)
+![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/makes-people-smile.svg)
 
 本插件实现了自如智家（Ziroom）智能家居设备的接入，可将自如智能设备自动接入[Home Assistant](https://www.home-assistant.io)。本插件能够控制灯、开关、插座、空调，能够自动更新设备的在线状态和实时状态，对于支持的设备能够显示门锁电量、功率、温度等数据。
 
