@@ -2,8 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "自如智家",
-        "description": "用所选身份登录。默认的「智爱家 App」身份不会把您手机上的「自如」App 挤下线；选「自如 App」身份则会把它挤下线。注意：智爱家身份会挤掉手机上已登录的智爱家 App。",
+        "title": "智爱家（ZIHOME）",
+        "description": "用所选身份登录。默认的「智爱家（ZIHOME）」身份不会把您手机上的「自如」App 挤下线；选「自如（Ziroom）」身份则会把它挤下线。注意：智爱家（ZIHOME）身份会挤掉手机上已登录的智爱家（ZIHOME）App。",
         "data": {
           "phone": "手机号",
           "password": "密码",
@@ -18,7 +18,7 @@
         }
       },
       "reauth_confirm": {
-        "title": "重新登录自如",
+        "title": "重新登录智爱家（ZIHOME）",
         "description": "登录已失效，请重新输入密码。",
         "data": {
           "phone": "手机号",
@@ -29,7 +29,7 @@
     },
     "error": {
       "invalid_auth": "手机号或密码错误",
-      "cannot_connect": "连接自如云端失败",
+      "cannot_connect": "连接智爱家（ZIHOME）服务失败",
       "no_home": "该账号下没有家庭"
     },
     "abort": {
@@ -40,7 +40,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "自如智家选项",
+        "title": "智爱家（ZIHOME）选项",
         "description": "修改后会重新加载集成。",
         "data": {
           "hid": "家庭",

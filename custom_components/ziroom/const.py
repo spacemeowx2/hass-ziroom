@@ -30,8 +30,8 @@ USER_AGENT = "Xiaomi#M2102K1AC"
 CLIENT_TYPE = "1"
 APP_TYPE = "1"
 IDENTITIES = {
-    "ziroom": {"client_id": "1", "sys": "app", "bu": "ZU_ZHU", "label": "自如 App"},
-    "zhiaijia": {"client_id": "4", "sys": "zihome-app", "bu": "JIA_ZHUANG_SHI_CHANG", "label": "智爱家 App"},
+    "ziroom": {"client_id": "1", "sys": "app", "bu": "ZU_ZHU", "label": "自如（Ziroom）"},
+    "zhiaijia": {"client_id": "4", "sys": "zihome-app", "bu": "JIA_ZHUANG_SHI_CHANG", "label": "智爱家（ZIHOME）"},
     "yezhu": {"client_id": "14", "sys": "yezhu-app", "bu": "YE_ZHU", "label": "业主端"},
 }
 DEFAULT_IDENTITY = "zhiaijia"

@@ -1,4 +1,4 @@
-# 自如智家 (Ziroom) for Home Assistant
+# 智爱家 (ZIHOME) for Home Assistant
 
 [![通过HACS添加集成](https://my.home-assistant.io/badges/hacs_repository.svg)][hacs]
 
@@ -6,7 +6,7 @@
 ![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/powered-by-electricity.svg)
 ![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/makes-people-smile.svg)
 
-本插件实现了自如智家（Ziroom）智能家居设备的接入，可将自如智能设备自动接入[Home Assistant](https://www.home-assistant.io)。本插件能够控制灯、开关、插座、空调，能够自动更新设备的在线状态和实时状态，对于支持的设备能够显示门锁电量、功率、温度等数据。
+本插件实现了智爱家（ZIHOME）智能家居设备的接入，可将自如智能设备自动接入[Home Assistant](https://www.home-assistant.io)。本插件能够控制灯、开关、插座、空调，能够自动更新设备的在线状态和实时状态，对于支持的设备能够显示门锁电量、功率、温度等数据。
 
 目前测试已支持的设备包括：
 
@@ -26,7 +26,7 @@
 
 ## 添加设备
 
-首先在手机上下载「自如」App，并按照提示将家中的智能设备接入网络。本插件只支持通过手机号和密码登录。
+首先在手机上下载「智爱家（ZIHOME）」App（或使用「自如」App 中的智能家居功能），并按照提示将家中的智能设备接入网络。本插件只支持通过手机号和密码登录。
 
 添加设备后，您可以在 App 中设置好设备所处的房间（例如「客厅」「卧室」等）和设备名称（例如「吊灯」「灯带」等），本插件能够自动读取相关信息并显示在 Home Assistant 中。
 
@@ -54,14 +54,14 @@ cp -r hass-ziroom/custom_components/ziroom ~/hass/custom_components
 
 ## 配置方式
 
-安装完成后，重启 Home Assistant。待 Home Assistant 启动后，在「设置」菜单中点击「设备与服务」选项，在新界面中选择「添加集成」，搜索「自如智家」，按照提示操作即可。
+安装完成后，重启 Home Assistant。待 Home Assistant 启动后，在「设置」菜单中点击「设备与服务」选项，在新界面中选择「添加集成」，搜索「智爱家」，按照提示操作即可。
 
 添加集成时需要填写手机号和密码，并选择登录身份：
 
 | 登录身份 | 说明 |
 | - | - |
-| 智爱家 App（默认） | 用这个身份登录，不会把您手机上的「自如」App 挤下线 |
-| 自如 App | 用这个身份登录，会把您手机上的「自如」App 挤下线 |
+| 智爱家（ZIHOME）（默认） | 用这个身份登录，不会把您手机上的「自如」App 挤下线 |
+| 自如（Ziroom） | 用这个身份登录，会把您手机上的「自如」App 挤下线 |
 | 业主端 | 业主端账号使用 |
 
 一个账号只能添加一次。账号下有多个家庭时，添加时选择一个，之后可以在集成选项里切换。

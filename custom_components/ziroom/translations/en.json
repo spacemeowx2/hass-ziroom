@@ -2,8 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "Ziroom smart home",
-        "description": "Sign in with the chosen identity. The default 智爱家 App identity does not log out the 自如 app on your phone; the 自如 App identity does. Note: the 智爱家 identity logs out a 智爱家 app that is signed in on your phone.",
+        "title": "ZIHOME (智爱家)",
+        "description": "Sign in with the chosen identity. The default ZIHOME (智爱家) identity does not log out the 自如 (Ziroom) app on your phone; the 自如 (Ziroom) identity does. Note: the ZIHOME (智爱家) identity logs out a ZIHOME (智爱家) app that is signed in on your phone.",
         "data": {
           "phone": "Phone number",
           "password": "Password",
@@ -18,7 +18,7 @@
         }
       },
       "reauth_confirm": {
-        "title": "Sign in to Ziroom again",
+        "title": "Sign in to ZIHOME (智爱家) again",
         "description": "The sign-in is no longer valid. Enter the password again.",
         "data": {
           "phone": "Phone number",
@@ -29,7 +29,7 @@
     },
     "error": {
       "invalid_auth": "Invalid phone number or password",
-      "cannot_connect": "Failed to connect to the Ziroom cloud",
+      "cannot_connect": "Failed to connect to the ZIHOME (智爱家) service",
       "no_home": "No home found under this account"
     },
     "abort": {
@@ -40,7 +40,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Ziroom smart home options",
+        "title": "ZIHOME (智爱家) options",
         "description": "The integration is reloaded after saving.",
         "data": {
           "hid": "Home",

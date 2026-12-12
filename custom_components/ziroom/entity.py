@@ -61,10 +61,9 @@ class ZiroomEntity(CoordinatorEntity[ZiroomCoordinator]):
         return DeviceInfo(
             identifiers={(DOMAIN, f"{uid}_{self._dev_uuid}")},
             name=device.name if device else self._dev_uuid,
-            manufacturer="自如",
+            manufacturer="智爱家（ZIHOME）",
             model=(device.prod_type_name or device.model_code) if device else None,
             suggested_area=device.room_name if device else None,
-            configuration_url="https://ztoread.ziroom.com",
         )
 
     def _state(self, state_code: str | None) -> str | None:
